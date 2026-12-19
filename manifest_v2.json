@@ -1,0 +1,69 @@
+{
+  "item": {
+    "id": "979882125570",
+    "restype": "watchface",
+    "name": "GTA:罪恶都市",
+    "description": "⚠️注意支持的型号和固件有限，请确认你的型号和固件版本符合如下列表，不匹配的型号和固件不予退款⚠️\n米环10：3.1.33\n米环9：3.1.35\n米环11： 4.100.179 \n米环9Pro：3.1.190\n米环10Pro： 3.101.043 \n红米6： 3.100.043\n\n罪恶都市是一款高自由度的开放世界犯罪题材类游戏。游戏沿袭了经典原作的各种特性：整座海滨城市全3D呈现，白天黑夜和路灯红绿灯都会随时间变化，可以自由步行、驾驶各种车辆、拔枪射击。行人被击中会掉落金钱，捡起来就是你的。撞人、抢车、开枪都会引来警察追捕，通缉升级后警车越追越凶，不过你也可以反过来抢一辆警车，甚至开上坦克满街碾。小屏不是缩水，是随时随地开干。\n\n游戏处于公测阶段，各种内容尚不完善，后续会逐步开发各大岛屿，接入剧情任务，角色养成。如遇bug可在频道反馈。\n\n交流群：1138104334\n📞售后QQ群：920118691\n🔑进群答案：会",
+    "preview": [
+      "media/手环9Pro-20261219-091540-60pct.png",
+      "media/手环9Pro-20261219-092450-60pct.png",
+      "media/手环9Pro-20261219-091632-60pct.png",
+      "media/_cell_r2c0.png",
+      "media/GTA：罪恶都市_声明.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/gta.jpg",
+    "author": [
+      {
+        "name": "YGAME",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-rw6-100043.bin",
+      "versionCode": 68868
+    },
+    "xmb10": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-mb10-33.bin",
+      "versionCode": 68868
+    },
+    "xmb10nfc": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-mb10-33.bin",
+      "versionCode": 68868
+    },
+    "xmb10p": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-10pro-043.bin",
+      "versionCode": 68868
+    },
+    "xmb11": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-m11-4179.bin",
+      "versionCode": 68868
+    },
+    "xmb11nfc": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-m11-4179.bin",
+      "versionCode": 68868
+    },
+    "xmb9": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-m9-35.bin",
+      "versionCode": 68868
+    },
+    "xmb9p": {
+      "version": "1.13.4",
+      "file_name": "downloads/gta-9p-190.bin",
+      "versionCode": 68868
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
